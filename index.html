@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PrimeStep Flooring — Beautiful Floors, Built to Last</title>
+<meta name="description" content="PrimeStep Flooring installs hardwood, laminate, vinyl plank and tile floors in the Greater Edmonton Area. See our projects before, during and after.">
+<style>
+  :root{
+    --walnut:#4a3220; --oak:#b07d4f; --cream:#faf5ee; --sand:#efe3d3;
+    --ink:#2c2118; --soft:#6f5d4b; --card:#ffffff;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; color:var(--ink); background:var(--cream); line-height:1.55;}
+  a{color:var(--walnut);}
+  header.site{background:var(--walnut); color:#fff; padding:14px 20px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;}
+  header.site .brand{font-size:1.45rem; letter-spacing:.5px;}
+  header.site .brand span{color:var(--oak);}
+  nav a{color:#f3e7d7; text-decoration:none; margin-left:18px; font-size:.98rem;}
+  nav a:hover{text-decoration:underline;}
+  .hero{background:linear-gradient(rgba(44,28,14,.45),rgba(44,28,14,.55)), url('images/hero.jpg') center/cover no-repeat; color:#fff; text-align:center; padding:96px 20px 84px;}
+  .hero h1{font-size:2.6rem; font-weight:normal; margin-bottom:14px;}
+  .hero p{max-width:640px; margin:0 auto 26px; font-size:1.08rem;}
+  .btn{display:inline-block; background:var(--oak); color:#fff; text-decoration:none; padding:12px 26px; border-radius:6px; margin:4px; font-size:1rem;}
+  .btn.light{background:transparent; border:2px solid #fff;}
+  section{max-width:1080px; margin:0 auto; padding:52px 20px 8px;}
+  h2{font-size:1.9rem; font-weight:normal; color:var(--walnut); margin-bottom:10px;}
+  .lead{color:var(--soft); max-width:760px; margin-bottom:26px;}
+  .project{background:var(--card); border:1px solid #e4d5c0; border-radius:12px; padding:22px; margin-bottom:30px; box-shadow:0 2px 10px rgba(74,50,32,.06);}
+  .project h3{font-size:1.35rem; color:var(--walnut); margin-bottom:6px;}
+  .project p.desc{color:var(--soft); margin-bottom:18px;}
+  .stages{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+  .stage figure{margin:0;}
+  .stage img{width:100%; height:210px; object-fit:cover; border-radius:8px; display:block;}
+  .stage .tag{display:inline-block; background:var(--walnut); color:#fff; font-size:.78rem; letter-spacing:1px; padding:3px 10px; border-radius:20px; margin:10px 0 4px; text-transform:uppercase;}
+  .stage figcaption{font-size:.92rem; color:var(--soft);}
+  .services{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+  .service{background:var(--sand); border-radius:10px; padding:18px; }
+  .service h4{color:var(--walnut); font-size:1.05rem; margin-bottom:4px;}
+  .service p{font-size:.93rem; color:var(--soft);}
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:14px;}
+  .step{background:var(--card); border:1px solid #e4d5c0; border-radius:10px; padding:16px;}
+  .step b{color:var(--oak); font-size:1.3rem;}
+  .step h4{color:var(--walnut); margin:4px 0;}
+  .step p{font-size:.92rem; color:var(--soft);}
+  .contact{background:var(--walnut); color:#f7ecdc; border-radius:12px; padding:28px; margin-bottom:10px;}
+  .contact h2{color:#fff;}
+  .contact a{color:#ffd9a8;}
+  footer{text-align:center; color:var(--soft); font-size:.88rem; padding:34px 20px 40px;}
+  @media (max-width:760px){
+    .stages,.services,.steps{grid-template-columns:1fr;}
+    .hero h1{font-size:2rem;}
+    .stage img{height:190px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="brand">PrimeStep <span>Flooring</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Beautiful Floors, Built to Last</h1>
+  <p>PrimeStep Flooring installs hardwood, laminate, vinyl plank and tile floors with care and craftsmanship. See our recent projects below — before, during and after — and imagine what we can do for your home.</p>
+  <a class="btn" href="#projects">View Our Projects</a>
+  <a class="btn light" href="#contact">Get a Free Quote</a>
+</div>
+
+<section id="about">
+  <h2>About PrimeStep Flooring</h2>
+  <p class="lead">PrimeStep Flooring is a new, owner-operated flooring installation business serving the Greater Edmonton Area. In our first three months we have completed kitchen, living room and bedroom floor transformations across the area, and we treat every project — large or small — like it is our own home. Every job is documented step by step, so you can see exactly how your floor was built.</p>
+</section>
+
+<section id="projects">
+  <h2>Recent Projects</h2>
+  <p class="lead">Real transformations, documented at every stage — before, during and after.</p>
+
+  <div class="project">
+    <h3>Oak Hardwood Living Room</h3>
+    <p class="desc">Old parquet and worn subfloor replaced with natural oak hardwood in a family living room. Full removal, subfloor levelling, and a satin finish.</p>
+    <div class="stages">
+      <div class="stage"><figure><img src="images/p1-before.jpg" alt="Old parquet floor before removal"><span class="tag">Before</span><figcaption>The old parquet floor before removal.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p1-during.jpg" alt="Oak planks being installed"><span class="tag">During</span><figcaption>Subfloor levelled and oak planks going down.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p1-after.jpg" alt="Finished oak hardwood living room"><span class="tag">After</span><figcaption>Finished oak hardwood with a warm satin finish.</figcaption></figure></div>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>Vinyl Plank Kitchen Makeover</h3>
+    <p class="desc">Water-damaged flooring replaced with waterproof luxury vinyl plank in a busy family kitchen — durable, easy to clean, and ready for daily life.</p>
+    <div class="stages">
+      <div class="stage"><figure><img src="images/p2-before.jpg" alt="Old kitchen floor before the makeover"><span class="tag">Before</span><figcaption>Dated, worn kitchen flooring before the makeover.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p2-during.jpg" alt="Vinyl plank installation in progress"><span class="tag">During</span><figcaption>Waterproof vinyl plank installation in progress.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p2-after.jpg" alt="Finished vinyl plank kitchen floor"><span class="tag">After</span><figcaption>Finished waterproof plank floor, kitchen-ready.</figcaption></figure></div>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>Laminate Bedroom Refresh</h3>
+    <p class="desc">Bedrooms refreshed with modern grey-wash laminate over a sound-dampening underlay — a fast, affordable transformation completed in two days.</p>
+    <div class="stages">
+      <div class="stage"><figure><img src="images/p3-before.jpg" alt="Bedroom before the refresh"><span class="tag">Before</span><figcaption>Faded flooring before the refresh.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p3-during.jpg" alt="Laminate planks being laid"><span class="tag">During</span><figcaption>Laminate planks clicking into place over new underlay.</figcaption></figure></div>
+      <div class="stage"><figure><img src="images/p3-after.jpg" alt="Finished grey-wash laminate bedroom"><span class="tag">After</span><figcaption>Bright, modern laminate — done in two days.</figcaption></figure></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <p class="lead">From removal to the final trim, one crew handles your whole floor.</p>
+  <div class="services">
+    <div class="service"><h4>Hardwood Installation</h4><p>Solid and engineered hardwood, nailed or glued, with a level, squeak-free base.</p></div>
+    <div class="service"><h4>Laminate Installation</h4><p>Fast, affordable click-lock laminate with proper underlay and expansion gaps.</p></div>
+    <div class="service"><h4>Luxury Vinyl Plank</h4><p>Waterproof LVP for kitchens, bathrooms and basements — built for daily life.</p></div>
+    <div class="service"><h4>Tile Flooring</h4><p>Ceramic and porcelain tile, set straight and grouted clean.</p></div>
+    <div class="service"><h4>Removal &amp; Subfloor Prep</h4><p>Old floor removal, disposal, levelling and moisture checks before we lay a plank.</p></div>
+    <div class="service"><h4>Baseboards &amp; Trim</h4><p>Baseboards and finishing trim fitted for a clean, finished edge on every job.</p></div>
+  </div>
+</section>
+
+<section id="process">
+  <h2>Our Process</h2>
+  <p class="lead">Simple, documented, and tidy — you see every stage of your own project, just like the galleries above.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h4>Free Estimate</h4><p>Tell us about your project; we measure, advise on materials, and quote with no pressure.</p></div>
+    <div class="step"><b>2</b><h4>Removal &amp; Prep</h4><p>Old flooring out, subfloor levelled and checked — the foundation of a lasting floor.</p></div>
+    <div class="step"><b>3</b><h4>Installation</h4><p>Your new floor installed with care, photographed as it goes down.</p></div>
+    <div class="step"><b>4</b><h4>Finish &amp; Walkthrough</h4><p>Trim fitted, site cleaned, and a final walkthrough with you before we call it done.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>Get a Free Quote</h2>
+    <p>Thinking about new floors? Send us a message and tell us about your project — we will reply with next steps and a free estimate.</p>
+    <p style="margin-top:14px;">📞 <a href="tel:+17805550123">(780) 555-0123</a> &nbsp;·&nbsp; ✉️ <a href="mailto:hello@primestepflooring.example">hello@primestepflooring.example</a></p>
+    <p style="margin-top:6px;">Hours: Mon–Sat, 8:00 a.m. – 6:00 p.m. · Serving the Greater Edmonton Area</p>
+  </div>
+</section>
+
+<footer>
+  PrimeStep Flooring — sample website. Business details and project photos shown are placeholders for review.
+</footer>
+
+</body>
+</html>
